@@ -1,0 +1,4 @@
+unit_name,  VOM, FOM, OCC
+ngcc,       25.0,  150.0, 2000.0
+geothermal, 75,  300, 6000
+coal,       54,  220, 4500        

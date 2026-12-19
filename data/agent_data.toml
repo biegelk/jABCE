@@ -1,0 +1,21 @@
+[1]
+  [1.ngcc]
+    VOM = -0.1
+    FOM = -0.1
+    OCC = -0.05
+  [1.geothermal]
+    VOM = 0.25
+    FOM = 0.25
+    OCC = 0.1
+  [1.financial_params]
+    wacc = 0.07
+    icr = 10
+    abc = -1037.46
+[2]
+  [2.ngcc]
+    VOM = 0.08
+    FOM = 0.15
+    OCC = 0.25
+  [2.geothermal]
+    VOM = -0.5
+    OCC = -0.35

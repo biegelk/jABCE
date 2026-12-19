@@ -1,0 +1,15 @@
+[market]
+P_ENS = 76
+demand = [1000, 800, 750, 1100]
+
+[unit_specs]
+names = ["ngcc", "ngct"]
+c = [25, 75]
+k = [60, 100]
+occ = [100, 300]
+cap = [100, 75]
+n_max = [15, 15]
+
+[start]
+n1 = [4, 5]
+n2 = [4, 5]
